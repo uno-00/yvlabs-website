@@ -1,0 +1,10 @@
+# Build output (upload zip for Hostinger)
+deploy/
+
+# Unused early sample page
+demo.html
+
+# OS / editor files
+Thumbs.db
+.DS_Store
+.vscode/
