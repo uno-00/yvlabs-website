@@ -1,6 +1,6 @@
 # YV Labs Website
 
-Official website for **YV Labs**, a web development agency in Nueva Ecija, Philippines.
+Official website for **YV Labs**, a web development studio in Nueva Ecija, Philippines.
 
 Live: **https://yvlabs.online**
 
